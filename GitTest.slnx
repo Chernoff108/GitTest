@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="GitTest/GitTest.vcxproj" Id="4e6074ae-0862-4a6e-af64-668704cb5c12" />
+</Solution>
